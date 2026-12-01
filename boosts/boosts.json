@@ -1,6 +1,6 @@
 {
  "source": "https://www.artix.com/calendar/",
- "updated": "2026-11-28T07:51:47Z",
+ "updated": "2026-12-01T05:48:44Z",
  "boosts": [
   {
    "name": "Void Aura Boost",
@@ -8,13 +8,6 @@
    "kind": "resource",
    "start": "2026-11-19",
    "end": "2026-11-26"
-  },
-  {
-   "name": "Double Gold Boost",
-   "group": "core",
-   "kind": "gold",
-   "start": "2026-11-20",
-   "end": "2026-11-23"
   },
   {
    "name": "Double Rep Boost",
