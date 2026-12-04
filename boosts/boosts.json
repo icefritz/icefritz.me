@@ -1,14 +1,7 @@
 {
  "source": "https://www.artix.com/calendar/",
- "updated": "2026-12-03T02:20:25Z",
+ "updated": "2026-12-04T04:18:59Z",
  "boosts": [
-  {
-   "name": "Void Aura Boost",
-   "group": "resource",
-   "kind": "resource",
-   "start": "2026-11-19",
-   "end": "2026-11-26"
-  },
   {
    "name": "Double ALL Boost",
    "group": "core",
