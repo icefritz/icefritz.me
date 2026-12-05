@@ -1,14 +1,7 @@
 {
  "source": "https://www.artix.com/calendar/",
- "updated": "2026-12-04T04:18:59Z",
+ "updated": "2026-12-05T07:49:06Z",
  "boosts": [
-  {
-   "name": "Double ALL Boost",
-   "group": "core",
-   "kind": "all",
-   "start": "2026-11-25",
-   "end": "2026-11-27"
-  },
   {
    "name": "Unidentified 34 & 35 Boost",
    "group": "resource",
