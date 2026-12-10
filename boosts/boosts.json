@@ -1,6 +1,6 @@
 {
  "source": "https://www.artix.com/calendar/",
- "updated": "2026-12-08T10:57:17Z",
+ "updated": "2026-12-10T03:04:23Z",
  "boosts": [
   {
    "name": "Unidentified 34 & 35 Boost",
@@ -8,13 +8,6 @@
    "kind": "resource",
    "start": "2026-11-26",
    "end": "2026-12-03"
-  },
-  {
-   "name": "Double Class Points Boost",
-   "group": "core",
-   "kind": "class",
-   "start": "2026-11-30",
-   "end": "2026-12-02"
   },
   {
    "name": "Double EXP Boost",
