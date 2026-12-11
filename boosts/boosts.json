@@ -1,14 +1,7 @@
 {
  "source": "https://www.artix.com/calendar/",
- "updated": "2026-12-10T03:04:23Z",
+ "updated": "2026-12-11T09:16:42Z",
  "boosts": [
-  {
-   "name": "Unidentified 34 & 35 Boost",
-   "group": "resource",
-   "kind": "resource",
-   "start": "2026-11-26",
-   "end": "2026-12-03"
-  },
   {
    "name": "Double EXP Boost",
    "group": "core",
