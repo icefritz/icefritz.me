@@ -1,6 +1,6 @@
 {
  "source": "https://www.artix.com/calendar/",
- "updated": "2026-12-15T15:26:17Z",
+ "updated": "2026-12-17T01:47:20Z",
  "boosts": [
   {
    "name": "Legion Token + Rib Boost",
@@ -8,13 +8,6 @@
    "kind": "resource",
    "start": "2026-12-03",
    "end": "2026-12-10"
-  },
-  {
-   "name": "Double Rep Boost",
-   "group": "core",
-   "kind": "rep",
-   "start": "2026-12-07",
-   "end": "2026-12-09"
   },
   {
    "name": "Double Class Points Boost",
