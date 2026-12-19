@@ -1,14 +1,7 @@
 {
  "source": "https://www.artix.com/calendar/",
- "updated": "2026-12-18T05:25:52Z",
+ "updated": "2026-12-19T00:35:56Z",
  "boosts": [
-  {
-   "name": "Double Class Points Boost",
-   "group": "core",
-   "kind": "class",
-   "start": "2026-12-09",
-   "end": "2026-12-11"
-  },
   {
    "name": "Celestial Dungeon Boost",
    "group": "resource",
