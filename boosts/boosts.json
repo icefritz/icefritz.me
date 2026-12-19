@@ -1,6 +1,6 @@
 {
  "source": "https://www.artix.com/calendar/",
- "updated": "2026-12-19T00:35:56Z",
+ "updated": "2026-12-19T23:53:00Z",
  "boosts": [
   {
    "name": "Celestial Dungeon Boost",
@@ -99,6 +99,1406 @@
    "kind": "all",
    "start": "2027-01-01",
    "end": "2027-01-04"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-01-04",
+   "end": "2027-01-06"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-01-06",
+   "end": "2027-01-08"
+  },
+  {
+   "name": "Dark Spirit Orbs Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-01-07",
+   "end": "2027-01-14"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-01-08",
+   "end": "2027-01-11"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-01-11",
+   "end": "2027-01-13"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-01-13",
+   "end": "2027-01-15"
+  },
+  {
+   "name": "Void Aura Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-01-14",
+   "end": "2027-01-21"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-01-15",
+   "end": "2027-01-18"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-01-18",
+   "end": "2027-01-20"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-01-20",
+   "end": "2027-01-22"
+  },
+  {
+   "name": "Unidentified 34 & 35 Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-01-21",
+   "end": "2027-01-28"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-01-22",
+   "end": "2027-01-25"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-01-25",
+   "end": "2027-01-27"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-01-27",
+   "end": "2027-01-29"
+  },
+  {
+   "name": "Legion Token + Rib Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-01-28",
+   "end": "2027-02-04"
+  },
+  {
+   "name": "Double ALL Boost",
+   "group": "core",
+   "kind": "all",
+   "start": "2027-01-29",
+   "end": "2027-02-01"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-02-01",
+   "end": "2027-02-03"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-02-03",
+   "end": "2027-02-05"
+  },
+  {
+   "name": "Celestial Dungeon Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-02-04",
+   "end": "2027-02-11"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-02-05",
+   "end": "2027-02-08"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-02-08",
+   "end": "2027-02-10"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-02-10",
+   "end": "2027-02-12"
+  },
+  {
+   "name": "Essences + Totems Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-02-11",
+   "end": "2027-02-18"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-02-12",
+   "end": "2027-02-15"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-02-15",
+   "end": "2027-02-17"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-02-17",
+   "end": "2027-02-19"
+  },
+  {
+   "name": "Blood Gems Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-02-18",
+   "end": "2027-02-25"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-02-19",
+   "end": "2027-02-22"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-02-22",
+   "end": "2027-02-24"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-02-24",
+   "end": "2027-02-26"
+  },
+  {
+   "name": "Spirit Orbs + Metals Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-02-25",
+   "end": "2027-03-04"
+  },
+  {
+   "name": "Double ALL Boost",
+   "group": "core",
+   "kind": "all",
+   "start": "2027-02-26",
+   "end": "2027-03-01"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-03-01",
+   "end": "2027-03-03"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-03-03",
+   "end": "2027-03-05"
+  },
+  {
+   "name": "Dark Spirit Orbs Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-03-04",
+   "end": "2027-03-11"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-03-05",
+   "end": "2027-03-08"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-03-08",
+   "end": "2027-03-10"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-03-10",
+   "end": "2027-03-12"
+  },
+  {
+   "name": "Void Aura Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-03-11",
+   "end": "2027-03-18"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-03-12",
+   "end": "2027-03-15"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-03-15",
+   "end": "2027-03-17"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-03-17",
+   "end": "2027-03-19"
+  },
+  {
+   "name": "Unidentified 34 & 35 Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-03-18",
+   "end": "2027-03-25"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-03-19",
+   "end": "2027-03-22"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-03-22",
+   "end": "2027-03-24"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-03-24",
+   "end": "2027-03-26"
+  },
+  {
+   "name": "Legion Token + Rib Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-03-25",
+   "end": "2027-04-01"
+  },
+  {
+   "name": "Double ALL Boost",
+   "group": "core",
+   "kind": "all",
+   "start": "2027-03-26",
+   "end": "2027-03-29"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-03-29",
+   "end": "2027-03-31"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-03-31",
+   "end": "2027-04-02"
+  },
+  {
+   "name": "Celestial Dungeon Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-04-01",
+   "end": "2027-04-08"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-04-02",
+   "end": "2027-04-05"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-04-05",
+   "end": "2027-04-07"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-04-07",
+   "end": "2027-04-09"
+  },
+  {
+   "name": "Essences + Totems Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-04-08",
+   "end": "2027-04-15"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-04-09",
+   "end": "2027-04-12"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-04-12",
+   "end": "2027-04-14"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-04-14",
+   "end": "2027-04-16"
+  },
+  {
+   "name": "Blood Gems Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-04-15",
+   "end": "2027-04-22"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-04-16",
+   "end": "2027-04-19"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-04-19",
+   "end": "2027-04-21"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-04-21",
+   "end": "2027-04-23"
+  },
+  {
+   "name": "Spirit Orbs + Metals Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-04-22",
+   "end": "2027-04-29"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-04-23",
+   "end": "2027-04-26"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-04-26",
+   "end": "2027-04-28"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-04-28",
+   "end": "2027-04-30"
+  },
+  {
+   "name": "Dark Spirit Orbs Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-04-29",
+   "end": "2027-05-06"
+  },
+  {
+   "name": "Double ALL Boost",
+   "group": "core",
+   "kind": "all",
+   "start": "2027-04-30",
+   "end": "2027-05-03"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-05-03",
+   "end": "2027-05-05"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-05-05",
+   "end": "2027-05-07"
+  },
+  {
+   "name": "Void Aura Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-05-06",
+   "end": "2027-05-13"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-05-07",
+   "end": "2027-05-10"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-05-10",
+   "end": "2027-05-12"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-05-12",
+   "end": "2027-05-14"
+  },
+  {
+   "name": "Unidentified 34 & 35 Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-05-13",
+   "end": "2027-05-20"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-05-14",
+   "end": "2027-05-17"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-05-17",
+   "end": "2027-05-19"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-05-19",
+   "end": "2027-05-21"
+  },
+  {
+   "name": "Legion Token + Rib Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-05-20",
+   "end": "2027-05-27"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-05-21",
+   "end": "2027-05-24"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-05-24",
+   "end": "2027-05-26"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-05-26",
+   "end": "2027-05-28"
+  },
+  {
+   "name": "Celestial Dungeon Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-05-27",
+   "end": "2027-06-03"
+  },
+  {
+   "name": "Double ALL Boost",
+   "group": "core",
+   "kind": "all",
+   "start": "2027-05-28",
+   "end": "2027-05-31"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-05-31",
+   "end": "2027-06-02"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-06-02",
+   "end": "2027-06-04"
+  },
+  {
+   "name": "Essences + Totems Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-06-03",
+   "end": "2027-06-10"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-06-04",
+   "end": "2027-06-07"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-06-07",
+   "end": "2027-06-09"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-06-09",
+   "end": "2027-06-11"
+  },
+  {
+   "name": "Blood Gems Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-06-10",
+   "end": "2027-06-17"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-06-11",
+   "end": "2027-06-14"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-06-14",
+   "end": "2027-06-16"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-06-16",
+   "end": "2027-06-18"
+  },
+  {
+   "name": "Spirit Orbs + Metals Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-06-17",
+   "end": "2027-06-24"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-06-18",
+   "end": "2027-06-21"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-06-21",
+   "end": "2027-06-23"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-06-23",
+   "end": "2027-06-25"
+  },
+  {
+   "name": "Dark Spirit Orbs Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-06-24",
+   "end": "2027-07-01"
+  },
+  {
+   "name": "Double ALL Boost",
+   "group": "core",
+   "kind": "all",
+   "start": "2027-06-25",
+   "end": "2027-06-28"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-06-28",
+   "end": "2027-06-30"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-06-30",
+   "end": "2027-07-02"
+  },
+  {
+   "name": "Void Aura Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-07-01",
+   "end": "2027-07-08"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-07-02",
+   "end": "2027-07-05"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-07-05",
+   "end": "2027-07-07"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-07-07",
+   "end": "2027-07-09"
+  },
+  {
+   "name": "Unidentified 34 & 35 Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-07-08",
+   "end": "2027-07-15"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-07-09",
+   "end": "2027-07-12"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-07-12",
+   "end": "2027-07-14"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-07-14",
+   "end": "2027-07-16"
+  },
+  {
+   "name": "Legion Token + Rib Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-07-15",
+   "end": "2027-07-22"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-07-16",
+   "end": "2027-07-19"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-07-19",
+   "end": "2027-07-21"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-07-21",
+   "end": "2027-07-23"
+  },
+  {
+   "name": "Celestial Dungeon Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-07-22",
+   "end": "2027-07-29"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-07-23",
+   "end": "2027-07-26"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-07-26",
+   "end": "2027-07-28"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-07-28",
+   "end": "2027-07-30"
+  },
+  {
+   "name": "Essences + Totems Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-07-29",
+   "end": "2027-08-05"
+  },
+  {
+   "name": "Double ALL Boost",
+   "group": "core",
+   "kind": "all",
+   "start": "2027-07-30",
+   "end": "2027-08-02"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-08-02",
+   "end": "2027-08-04"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-08-04",
+   "end": "2027-08-06"
+  },
+  {
+   "name": "Blood Gems Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-08-05",
+   "end": "2027-08-12"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-08-06",
+   "end": "2027-08-09"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-08-09",
+   "end": "2027-08-11"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-08-11",
+   "end": "2027-08-13"
+  },
+  {
+   "name": "Spirit Orbs + Metals Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-08-12",
+   "end": "2027-08-19"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-08-13",
+   "end": "2027-08-16"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-08-16",
+   "end": "2027-08-18"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-08-18",
+   "end": "2027-08-20"
+  },
+  {
+   "name": "Dark Spirit Orbs Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-08-19",
+   "end": "2027-08-26"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-08-20",
+   "end": "2027-08-23"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-08-23",
+   "end": "2027-08-25"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-08-25",
+   "end": "2027-08-27"
+  },
+  {
+   "name": "Void Aura Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-08-26",
+   "end": "2027-09-02"
+  },
+  {
+   "name": "Double ALL Boost",
+   "group": "core",
+   "kind": "all",
+   "start": "2027-08-27",
+   "end": "2027-08-30"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-08-30",
+   "end": "2027-09-01"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-09-01",
+   "end": "2027-09-03"
+  },
+  {
+   "name": "Unidentified 34 & 35 Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-09-02",
+   "end": "2027-09-09"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-09-03",
+   "end": "2027-09-06"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-09-06",
+   "end": "2027-09-08"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-09-08",
+   "end": "2027-09-10"
+  },
+  {
+   "name": "Legion Token + Rib Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-09-09",
+   "end": "2027-09-16"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-09-10",
+   "end": "2027-09-13"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-09-13",
+   "end": "2027-09-15"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-09-15",
+   "end": "2027-09-17"
+  },
+  {
+   "name": "Celestial Dungeon Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-09-16",
+   "end": "2027-09-23"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-09-17",
+   "end": "2027-09-20"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-09-20",
+   "end": "2027-09-22"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-09-22",
+   "end": "2027-09-24"
+  },
+  {
+   "name": "Essences + Totems Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-09-23",
+   "end": "2027-09-30"
+  },
+  {
+   "name": "Double ALL Boost",
+   "group": "core",
+   "kind": "all",
+   "start": "2027-09-24",
+   "end": "2027-09-27"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-09-27",
+   "end": "2027-09-29"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-09-29",
+   "end": "2027-10-01"
+  },
+  {
+   "name": "Blood Gems Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-09-30",
+   "end": "2027-10-07"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-10-01",
+   "end": "2027-10-04"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-10-04",
+   "end": "2027-10-06"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-10-06",
+   "end": "2027-10-08"
+  },
+  {
+   "name": "Spirit Orbs + Metals Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-10-07",
+   "end": "2027-10-14"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-10-08",
+   "end": "2027-10-11"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-10-11",
+   "end": "2027-10-13"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-10-13",
+   "end": "2027-10-15"
+  },
+  {
+   "name": "Dark Spirit Orbs Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-10-14",
+   "end": "2027-10-21"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-10-15",
+   "end": "2027-10-18"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-10-18",
+   "end": "2027-10-20"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-10-20",
+   "end": "2027-10-22"
+  },
+  {
+   "name": "Void Aura Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-10-21",
+   "end": "2027-10-28"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-10-22",
+   "end": "2027-10-25"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-10-25",
+   "end": "2027-10-27"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-10-27",
+   "end": "2027-10-29"
+  },
+  {
+   "name": "Unidentified 34 & 35 Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-10-28",
+   "end": "2027-11-04"
+  },
+  {
+   "name": "Double ALL Boost",
+   "group": "core",
+   "kind": "all",
+   "start": "2027-10-29",
+   "end": "2027-11-01"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-11-01",
+   "end": "2027-11-03"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-11-03",
+   "end": "2027-11-05"
+  },
+  {
+   "name": "Legion Token + Rib Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-11-04",
+   "end": "2027-11-11"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-11-05",
+   "end": "2027-11-08"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-11-08",
+   "end": "2027-11-10"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-11-10",
+   "end": "2027-11-12"
+  },
+  {
+   "name": "Celestial Dungeon Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-11-11",
+   "end": "2027-11-18"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-11-12",
+   "end": "2027-11-15"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-11-15",
+   "end": "2027-11-17"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-11-17",
+   "end": "2027-11-19"
+  },
+  {
+   "name": "Essences + Totems Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-11-18",
+   "end": "2027-11-25"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-11-19",
+   "end": "2027-11-22"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-11-22",
+   "end": "2027-11-24"
+  },
+  {
+   "name": "Double ALL Boost",
+   "group": "core",
+   "kind": "all",
+   "start": "2027-11-24",
+   "end": "2027-11-26"
+  },
+  {
+   "name": "Blood Gems Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-11-25",
+   "end": "2027-12-02"
+  },
+  {
+   "name": "Double ALL Boost",
+   "group": "core",
+   "kind": "all",
+   "start": "2027-11-26",
+   "end": "2027-11-29"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-11-29",
+   "end": "2027-12-01"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-12-01",
+   "end": "2027-12-03"
+  },
+  {
+   "name": "Spirit Orbs + Metals Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-12-02",
+   "end": "2027-12-09"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-12-03",
+   "end": "2027-12-06"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-12-06",
+   "end": "2027-12-08"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-12-08",
+   "end": "2027-12-10"
+  },
+  {
+   "name": "Dark Spirit Orbs Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-12-09",
+   "end": "2027-12-16"
+  },
+  {
+   "name": "Double EXP Boost",
+   "group": "core",
+   "kind": "xp",
+   "start": "2027-12-10",
+   "end": "2027-12-13"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-12-13",
+   "end": "2027-12-15"
+  },
+  {
+   "name": "Double Rep Boost",
+   "group": "core",
+   "kind": "rep",
+   "start": "2027-12-15",
+   "end": "2027-12-17"
+  },
+  {
+   "name": "Void Aura Boost",
+   "group": "resource",
+   "kind": "resource",
+   "start": "2027-12-16",
+   "end": "2027-12-23"
+  },
+  {
+   "name": "Double Class Points Boost",
+   "group": "core",
+   "kind": "class",
+   "start": "2027-12-17",
+   "end": "2027-12-20"
   }
  ]
 }
