@@ -1,6 +1,6 @@
 {
  "source": "https://www.artix.com/calendar/",
- "updated": "2026-12-22T02:40:51Z",
+ "updated": "2026-12-22T19:21:31Z",
  "boosts": [
   {
    "name": "Celestial Dungeon Boost",
@@ -1499,6 +1499,13 @@
    "kind": "xp",
    "start": "2027-12-20",
    "end": "2027-12-22"
+  },
+  {
+   "name": "Double Gold Boost",
+   "group": "core",
+   "kind": "gold",
+   "start": "2027-12-22",
+   "end": "2027-12-24"
   }
  ]
 }
