@@ -1,14 +1,7 @@
 {
  "source": "https://www.artix.com/calendar/",
- "updated": "2026-12-25T01:21:15Z",
+ "updated": "2026-12-26T01:11:57Z",
  "boosts": [
-  {
-   "name": "Double Rep Boost",
-   "group": "core",
-   "kind": "rep",
-   "start": "2026-12-16",
-   "end": "2026-12-18"
-  },
   {
    "name": "Essences + Totems Boost",
    "group": "resource",
