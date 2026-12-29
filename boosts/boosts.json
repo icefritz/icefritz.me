@@ -1,6 +1,6 @@
 {
  "source": "https://www.artix.com/calendar/",
- "updated": "2026-12-29T07:09:48Z",
+ "updated": "2026-12-29T17:16:56Z",
  "boosts": [
   {
    "name": "Essences + Totems Boost",
@@ -1499,6 +1499,13 @@
    "kind": "all",
    "start": "2027-12-27",
    "end": "2027-12-29"
+  },
+  {
+   "name": "Double ALL Boost",
+   "group": "core",
+   "kind": "all",
+   "start": "2027-12-29",
+   "end": "2027-12-31"
   }
  ]
 }
