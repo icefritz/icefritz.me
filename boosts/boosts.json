@@ -1,6 +1,6 @@
 {
  "source": "https://www.artix.com/calendar/",
- "updated": "2026-12-30T23:38:46Z",
+ "updated": "2026-12-31T06:24:18Z",
  "boosts": [
   {
    "name": "Essences + Totems Boost",
@@ -8,13 +8,6 @@
    "kind": "resource",
    "start": "2026-12-17",
    "end": "2026-12-24"
-  },
-  {
-   "name": "Double EXP Boost",
-   "group": "core",
-   "kind": "xp",
-   "start": "2026-12-21",
-   "end": "2026-12-23"
   },
   {
    "name": "Double Gold Boost",
