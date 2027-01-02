@@ -1,14 +1,7 @@
 {
  "source": "https://www.artix.com/calendar/",
- "updated": "2027-01-01T06:57:02Z",
+ "updated": "2027-01-02T06:20:03Z",
  "boosts": [
-  {
-   "name": "Double Gold Boost",
-   "group": "core",
-   "kind": "gold",
-   "start": "2026-12-23",
-   "end": "2026-12-25"
-  },
   {
    "name": "Blood Gems Boost",
    "group": "resource",
